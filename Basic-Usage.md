@@ -8,7 +8,7 @@ You can test the api out by first starting the server from the <code>server.js</
 * <code>npm start</code>
 * <code>node server.js</code>
 <br/>
-Once you have started the server successfully, you need to set the API Key that you have obtained from steam. You can get one <a href="http://steamcommunity.com/dev/apikey">here</a>. Then, set the <code>dotaApi.APIKEY</code> to your api key by doing the following. <code>dotaApi.APIKEY = <your api key>;</code>. <br/>Now, you can test the api calls by using the routes that are setup on <code>server.js</code>
+Once you have started the server successfully, you need to set the API Key that you have obtained from steam. You can get one <a href="http://steamcommunity.com/dev/apikey">here</a>. Then, set the <code>dotaApi.APIKEY</code> to your api key by doing the following. <code>dotaApi.APIKEY = (your api key);</code>. <br/>Now, you can test the api calls by using the routes that are setup on <code>server.js</code>
 <br/><h4>Example calls:</h4><br/>
 <ul>
    <li>`http://localhost:3000/`</li>
